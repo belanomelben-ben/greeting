@@ -8,5 +8,5 @@ console.log("I am " + age + " years old.");
 console.log("My hobby is " + hobby + ".");
 
 if (hobby === "Watching Anime") {
-    console.log("Hey! Anime is fun to watch! please please");
+    console.log("Hey! Anime is fun to watch! koko");
 }
